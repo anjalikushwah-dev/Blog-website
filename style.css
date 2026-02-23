@@ -1,0 +1,124 @@
+body{
+  margin:0;
+  font-family:Arial;
+  background:#f3f4f6;
+}
+
+/* Header */
+header{
+  background:#0f172a;
+  color:white;
+  padding:15px 10%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+#toggleBtn{
+  padding:8px 15px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+/* Add Blog Box */
+.add-blog{
+  display:none;
+  background:#111827;
+  padding:40px 10%;
+}
+
+.form-box{
+  max-width:800px;
+  margin:auto;
+  background:white;
+  padding:25px;
+  border-radius:12px;
+}
+
+.form-box input,
+.form-box textarea{
+  width:100%;
+  margin-top:10px;
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #ddd;
+}
+
+.form-box button{
+  margin-top:10px;
+  width:100%;
+  padding:10px;
+  background:#2563eb;
+  color:white;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+}
+
+/* Blogs */
+.blog-section{
+  padding:30px 10%;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+  gap:20px;
+}
+
+.blog-card{
+  background:white;
+  padding:15px;
+  border-radius:12px;
+  box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.blog-card img{
+  width:100%;
+  border-radius:10px;
+  margin-bottom:10px;
+  max-height:200px;
+  object-fit:cover;
+}
+
+.meta{
+  font-size:13px;
+  color:gray;
+  margin-top:5px;
+}
+
+.actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-top:10px;
+}
+
+.actions button{
+  padding:6px 10px;
+  border:none;
+  border-radius:6px;
+  cursor:pointer;
+}
+
+/* Comments */
+.comment-box{
+  margin-top:10px;
+}
+
+.comment-box input{
+  width:100%;
+  padding:6px;
+  margin-top:5px;
+}
+
+.comment-list{
+  margin-top:8px;
+  font-size:13px;
+  background:#f1f5f9;
+  padding:5px;
+  border-radius:6px;
+}
+
+.comment-item{
+  border-bottom:1px solid #ddd;
+  padding:3px 0;
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Realtime Blog</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>My Blog</h1>
+  <button id="toggleBtn">➕ Create Post</button>
+</header>
+
+<!-- Hidden Create Blog Box -->
+<section class="add-blog" id="addBlogBox">
+  <div class="form-box">
+    <h2>Create New Blog</h2>
+
+    <input id="blogTitle" placeholder="Blog Title">
+    <input id="blogCategory" placeholder="Category">
+
+    <!-- Image Upload -->
+    <input type="file" id="blogImage" accept="image/*">
+
+    <textarea id="blogContent" placeholder="Write your blog..."></textarea>
+
+    <button onclick="addBlog()">Publish</button>
+  </div>
+</section>
+
+<!-- Blogs -->
+<section class="blog-section" id="blogSection"></section>
+
+<script src="script.js"></script>
+</body>
+</html>
